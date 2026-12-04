@@ -13046,18 +13046,6 @@
         <name><![CDATA[帕恰狗·壁纸]]></name>
         <info><![CDATA[帕恰狗家具]]></info>
         <recycleMaterialArray>
-            <recycleMaterial>
-                <materialId>67239984</materialId>
-                <materialNum>70</materialNum>
-            </recycleMaterial>
-            <recycleMaterial>
-                <materialId>117506052</materialId>
-                <materialNum>1</materialNum>
-            </recycleMaterial>
-            <recycleMaterial>
-                <materialId>117506054</materialId>
-                <materialNum>1</materialNum>
-            </recycleMaterial>
         </recycleMaterialArray>
         <rechargeMoneyPerDay>0</rechargeMoneyPerDay>
         <settleType>100</settleType>
@@ -13078,18 +13066,6 @@
         <name><![CDATA[帕恰狗·地板]]></name>
         <info><![CDATA[帕恰狗家具]]></info>
         <recycleMaterialArray>
-            <recycleMaterial>
-                <materialId>67239984</materialId>
-                <materialNum>70</materialNum>
-            </recycleMaterial>
-            <recycleMaterial>
-                <materialId>117506054</materialId>
-                <materialNum>1</materialNum>
-            </recycleMaterial>
-            <recycleMaterial>
-                <materialId>117506057</materialId>
-                <materialNum>1</materialNum>
-            </recycleMaterial>
         </recycleMaterialArray>
         <rechargeMoneyPerDay>0</rechargeMoneyPerDay>
         <settleType>100</settleType>
@@ -13110,18 +13086,6 @@
         <name><![CDATA[帕恰狗·门]]></name>
         <info><![CDATA[帕恰狗家具]]></info>
         <recycleMaterialArray>
-            <recycleMaterial>
-                <materialId>67239984</materialId>
-                <materialNum>70</materialNum>
-            </recycleMaterial>
-            <recycleMaterial>
-                <materialId>117506051</materialId>
-                <materialNum>1</materialNum>
-            </recycleMaterial>
-            <recycleMaterial>
-                <materialId>117506055</materialId>
-                <materialNum>1</materialNum>
-            </recycleMaterial>
         </recycleMaterialArray>
         <rechargeMoneyPerDay>0</rechargeMoneyPerDay>
         <settleType>100</settleType>
@@ -13142,18 +13106,6 @@
         <name><![CDATA[美乐蒂·壁纸]]></name>
         <info><![CDATA[美乐蒂家具]]></info>
         <recycleMaterialArray>
-            <recycleMaterial>
-                <materialId>67239984</materialId>
-                <materialNum>70</materialNum>
-            </recycleMaterial>
-            <recycleMaterial>
-                <materialId>117506057</materialId>
-                <materialNum>1</materialNum>
-            </recycleMaterial>
-            <recycleMaterial>
-                <materialId>117506054</materialId>
-                <materialNum>1</materialNum>
-            </recycleMaterial>
         </recycleMaterialArray>
         <rechargeMoneyPerDay>0</rechargeMoneyPerDay>
         <settleType>100</settleType>
@@ -13174,18 +13126,6 @@
         <name><![CDATA[美乐蒂·地板]]></name>
         <info><![CDATA[美乐蒂家具]]></info>
         <recycleMaterialArray>
-            <recycleMaterial>
-                <materialId>67239984</materialId>
-                <materialNum>70</materialNum>
-            </recycleMaterial>
-            <recycleMaterial>
-                <materialId>117506051</materialId>
-                <materialNum>1</materialNum>
-            </recycleMaterial>
-            <recycleMaterial>
-                <materialId>117506054</materialId>
-                <materialNum>1</materialNum>
-            </recycleMaterial>
         </recycleMaterialArray>
         <rechargeMoneyPerDay>0</rechargeMoneyPerDay>
         <settleType>100</settleType>
@@ -13206,18 +13146,6 @@
         <name><![CDATA[美乐蒂·门]]></name>
         <info><![CDATA[美乐蒂家具]]></info>
         <recycleMaterialArray>
-            <recycleMaterial>
-                <materialId>67239984</materialId>
-                <materialNum>70</materialNum>
-            </recycleMaterial>
-            <recycleMaterial>
-                <materialId>117506054</materialId>
-                <materialNum>1</materialNum>
-            </recycleMaterial>
-            <recycleMaterial>
-                <materialId>117506057</materialId>
-                <materialNum>1</materialNum>
-            </recycleMaterial>
         </recycleMaterialArray>
         <rechargeMoneyPerDay>0</rechargeMoneyPerDay>
         <settleType>100</settleType>
@@ -13494,6 +13422,66 @@
                 <materialId>117506054</materialId>
                 <materialNum>1</materialNum>
             </recycleMaterial>
+        </recycleMaterialArray>
+        <rechargeMoneyPerDay>0</rechargeMoneyPerDay>
+        <settleType>100</settleType>
+        <comfortable>15</comfortable>
+        <settleLayer>7</settleLayer>
+        <funcType>0</funcType>
+        <expireTime>0</expireTime>
+        <buildLevel>0</buildLevel>
+        <sendExp>0</sendExp>
+        <buildEnergy>0</buildEnergy>
+        <buildMaterialArray>
+        </buildMaterialArray>
+        <productArray>
+        </productArray>
+    </Furniture>
+    <Furniture>
+        <id>121000440</id>
+        <name><![CDATA[炽焰红莲壁纸]]></name>
+        <info><![CDATA[炽焰红莲家具]]></info>
+        <recycleMaterialArray>
+        </recycleMaterialArray>
+        <rechargeMoneyPerDay>0</rechargeMoneyPerDay>
+        <settleType>100</settleType>
+        <comfortable>10</comfortable>
+        <settleLayer>5</settleLayer>
+        <funcType>0</funcType>
+        <expireTime>0</expireTime>
+        <buildLevel>0</buildLevel>
+        <sendExp>0</sendExp>
+        <buildEnergy>0</buildEnergy>
+        <buildMaterialArray>
+        </buildMaterialArray>
+        <productArray>
+        </productArray>
+    </Furniture>
+    <Furniture>
+        <id>121000441</id>
+        <name><![CDATA[炽焰红莲地板]]></name>
+        <info><![CDATA[炽焰红莲家具]]></info>
+        <recycleMaterialArray>
+        </recycleMaterialArray>
+        <rechargeMoneyPerDay>0</rechargeMoneyPerDay>
+        <settleType>100</settleType>
+        <comfortable>10</comfortable>
+        <settleLayer>3</settleLayer>
+        <funcType>0</funcType>
+        <expireTime>0</expireTime>
+        <buildLevel>0</buildLevel>
+        <sendExp>0</sendExp>
+        <buildEnergy>0</buildEnergy>
+        <buildMaterialArray>
+        </buildMaterialArray>
+        <productArray>
+        </productArray>
+    </Furniture>
+    <Furniture>
+        <id>121000442</id>
+        <name><![CDATA[炽焰红莲门]]></name>
+        <info><![CDATA[炽焰红莲家具]]></info>
+        <recycleMaterialArray>
         </recycleMaterialArray>
         <rechargeMoneyPerDay>0</rechargeMoneyPerDay>
         <settleType>100</settleType>
@@ -20222,18 +20210,6 @@
         <name><![CDATA[帕恰狗·墙饰]]></name>
         <info><![CDATA[帕恰狗家具]]></info>
         <recycleMaterialArray>
-            <recycleMaterial>
-                <materialId>67239984</materialId>
-                <materialNum>70</materialNum>
-            </recycleMaterial>
-            <recycleMaterial>
-                <materialId>117506054</materialId>
-                <materialNum>1</materialNum>
-            </recycleMaterial>
-            <recycleMaterial>
-                <materialId>117506057</materialId>
-                <materialNum>1</materialNum>
-            </recycleMaterial>
         </recycleMaterialArray>
         <rechargeMoneyPerDay>0</rechargeMoneyPerDay>
         <settleType>101</settleType>
@@ -20254,18 +20230,6 @@
         <name><![CDATA[美乐蒂·墙饰]]></name>
         <info><![CDATA[美乐蒂家具]]></info>
         <recycleMaterialArray>
-            <recycleMaterial>
-                <materialId>67239984</materialId>
-                <materialNum>70</materialNum>
-            </recycleMaterial>
-            <recycleMaterial>
-                <materialId>117506051</materialId>
-                <materialNum>1</materialNum>
-            </recycleMaterial>
-            <recycleMaterial>
-                <materialId>117506054</materialId>
-                <materialNum>1</materialNum>
-            </recycleMaterial>
         </recycleMaterialArray>
         <rechargeMoneyPerDay>0</rechargeMoneyPerDay>
         <settleType>101</settleType>
@@ -20358,6 +20322,26 @@
                 <materialId>117506054</materialId>
                 <materialNum>1</materialNum>
             </recycleMaterial>
+        </recycleMaterialArray>
+        <rechargeMoneyPerDay>0</rechargeMoneyPerDay>
+        <settleType>101</settleType>
+        <comfortable>8</comfortable>
+        <settleLayer>15</settleLayer>
+        <funcType>0</funcType>
+        <expireTime>0</expireTime>
+        <buildLevel>0</buildLevel>
+        <sendExp>0</sendExp>
+        <buildEnergy>0</buildEnergy>
+        <buildMaterialArray>
+        </buildMaterialArray>
+        <productArray>
+        </productArray>
+    </Furniture>
+    <Furniture>
+        <id>122000273</id>
+        <name><![CDATA[炽焰红莲墙饰]]></name>
+        <info><![CDATA[炽焰红莲家具]]></info>
+        <recycleMaterialArray>
         </recycleMaterialArray>
         <rechargeMoneyPerDay>0</rechargeMoneyPerDay>
         <settleType>101</settleType>
@@ -36406,18 +36390,6 @@
         <name><![CDATA[帕恰狗·床]]></name>
         <info><![CDATA[帕恰狗家具]]></info>
         <recycleMaterialArray>
-            <recycleMaterial>
-                <materialId>67239984</materialId>
-                <materialNum>70</materialNum>
-            </recycleMaterial>
-            <recycleMaterial>
-                <materialId>117506051</materialId>
-                <materialNum>1</materialNum>
-            </recycleMaterial>
-            <recycleMaterial>
-                <materialId>117506055</materialId>
-                <materialNum>1</materialNum>
-            </recycleMaterial>
         </recycleMaterialArray>
         <rechargeMoneyPerDay>0</rechargeMoneyPerDay>
         <settleType>102</settleType>
@@ -36438,18 +36410,6 @@
         <name><![CDATA[帕恰狗·地毯]]></name>
         <info><![CDATA[帕恰狗家具]]></info>
         <recycleMaterialArray>
-            <recycleMaterial>
-                <materialId>67239984</materialId>
-                <materialNum>70</materialNum>
-            </recycleMaterial>
-            <recycleMaterial>
-                <materialId>117506051</materialId>
-                <materialNum>1</materialNum>
-            </recycleMaterial>
-            <recycleMaterial>
-                <materialId>117506054</materialId>
-                <materialNum>1</materialNum>
-            </recycleMaterial>
         </recycleMaterialArray>
         <rechargeMoneyPerDay>0</rechargeMoneyPerDay>
         <settleType>102</settleType>
@@ -36470,18 +36430,6 @@
         <name><![CDATA[帕恰狗·凳子]]></name>
         <info><![CDATA[帕恰狗家具]]></info>
         <recycleMaterialArray>
-            <recycleMaterial>
-                <materialId>67239984</materialId>
-                <materialNum>70</materialNum>
-            </recycleMaterial>
-            <recycleMaterial>
-                <materialId>117506054</materialId>
-                <materialNum>1</materialNum>
-            </recycleMaterial>
-            <recycleMaterial>
-                <materialId>117506057</materialId>
-                <materialNum>1</materialNum>
-            </recycleMaterial>
         </recycleMaterialArray>
         <rechargeMoneyPerDay>0</rechargeMoneyPerDay>
         <settleType>102</settleType>
@@ -36502,18 +36450,6 @@
         <name><![CDATA[帕恰狗·桌子]]></name>
         <info><![CDATA[帕恰狗家具]]></info>
         <recycleMaterialArray>
-            <recycleMaterial>
-                <materialId>67239984</materialId>
-                <materialNum>70</materialNum>
-            </recycleMaterial>
-            <recycleMaterial>
-                <materialId>117506051</materialId>
-                <materialNum>1</materialNum>
-            </recycleMaterial>
-            <recycleMaterial>
-                <materialId>117506055</materialId>
-                <materialNum>1</materialNum>
-            </recycleMaterial>
         </recycleMaterialArray>
         <rechargeMoneyPerDay>0</rechargeMoneyPerDay>
         <settleType>102</settleType>
@@ -36534,18 +36470,6 @@
         <name><![CDATA[美乐蒂·床]]></name>
         <info><![CDATA[美乐蒂家具]]></info>
         <recycleMaterialArray>
-            <recycleMaterial>
-                <materialId>67239984</materialId>
-                <materialNum>70</materialNum>
-            </recycleMaterial>
-            <recycleMaterial>
-                <materialId>117506052</materialId>
-                <materialNum>1</materialNum>
-            </recycleMaterial>
-            <recycleMaterial>
-                <materialId>117506054</materialId>
-                <materialNum>1</materialNum>
-            </recycleMaterial>
         </recycleMaterialArray>
         <rechargeMoneyPerDay>0</rechargeMoneyPerDay>
         <settleType>102</settleType>
@@ -36566,18 +36490,6 @@
         <name><![CDATA[美乐蒂·地毯]]></name>
         <info><![CDATA[美乐蒂家具]]></info>
         <recycleMaterialArray>
-            <recycleMaterial>
-                <materialId>67239984</materialId>
-                <materialNum>70</materialNum>
-            </recycleMaterial>
-            <recycleMaterial>
-                <materialId>117506054</materialId>
-                <materialNum>1</materialNum>
-            </recycleMaterial>
-            <recycleMaterial>
-                <materialId>117506057</materialId>
-                <materialNum>1</materialNum>
-            </recycleMaterial>
         </recycleMaterialArray>
         <rechargeMoneyPerDay>0</rechargeMoneyPerDay>
         <settleType>102</settleType>
@@ -36598,18 +36510,6 @@
         <name><![CDATA[美乐蒂·凳子]]></name>
         <info><![CDATA[美乐蒂家具]]></info>
         <recycleMaterialArray>
-            <recycleMaterial>
-                <materialId>67239984</materialId>
-                <materialNum>70</materialNum>
-            </recycleMaterial>
-            <recycleMaterial>
-                <materialId>117506051</materialId>
-                <materialNum>1</materialNum>
-            </recycleMaterial>
-            <recycleMaterial>
-                <materialId>117506055</materialId>
-                <materialNum>1</materialNum>
-            </recycleMaterial>
         </recycleMaterialArray>
         <rechargeMoneyPerDay>0</rechargeMoneyPerDay>
         <settleType>102</settleType>
@@ -36630,18 +36530,6 @@
         <name><![CDATA[美乐蒂·桌子]]></name>
         <info><![CDATA[美乐蒂家具]]></info>
         <recycleMaterialArray>
-            <recycleMaterial>
-                <materialId>67239984</materialId>
-                <materialNum>70</materialNum>
-            </recycleMaterial>
-            <recycleMaterial>
-                <materialId>117506051</materialId>
-                <materialNum>1</materialNum>
-            </recycleMaterial>
-            <recycleMaterial>
-                <materialId>117506054</materialId>
-                <materialNum>1</materialNum>
-            </recycleMaterial>
         </recycleMaterialArray>
         <rechargeMoneyPerDay>0</rechargeMoneyPerDay>
         <settleType>102</settleType>
@@ -37010,6 +36898,86 @@
                 <materialId>117506054</materialId>
                 <materialNum>1</materialNum>
             </recycleMaterial>
+        </recycleMaterialArray>
+        <rechargeMoneyPerDay>0</rechargeMoneyPerDay>
+        <settleType>102</settleType>
+        <comfortable>7</comfortable>
+        <settleLayer>25</settleLayer>
+        <funcType>0</funcType>
+        <expireTime>0</expireTime>
+        <buildLevel>0</buildLevel>
+        <sendExp>0</sendExp>
+        <buildEnergy>0</buildEnergy>
+        <buildMaterialArray>
+        </buildMaterialArray>
+        <productArray>
+        </productArray>
+    </Furniture>
+    <Furniture>
+        <id>123000580</id>
+        <name><![CDATA[炽焰红莲床]]></name>
+        <info><![CDATA[炽焰红莲家具]]></info>
+        <recycleMaterialArray>
+        </recycleMaterialArray>
+        <rechargeMoneyPerDay>0</rechargeMoneyPerDay>
+        <settleType>102</settleType>
+        <comfortable>7</comfortable>
+        <settleLayer>23</settleLayer>
+        <funcType>0</funcType>
+        <expireTime>0</expireTime>
+        <buildLevel>0</buildLevel>
+        <sendExp>0</sendExp>
+        <buildEnergy>0</buildEnergy>
+        <buildMaterialArray>
+        </buildMaterialArray>
+        <productArray>
+        </productArray>
+    </Furniture>
+    <Furniture>
+        <id>123000581</id>
+        <name><![CDATA[炽焰红莲地毯]]></name>
+        <info><![CDATA[炽焰红莲家具]]></info>
+        <recycleMaterialArray>
+        </recycleMaterialArray>
+        <rechargeMoneyPerDay>0</rechargeMoneyPerDay>
+        <settleType>102</settleType>
+        <comfortable>7</comfortable>
+        <settleLayer>25</settleLayer>
+        <funcType>0</funcType>
+        <expireTime>0</expireTime>
+        <buildLevel>0</buildLevel>
+        <sendExp>0</sendExp>
+        <buildEnergy>0</buildEnergy>
+        <buildMaterialArray>
+        </buildMaterialArray>
+        <productArray>
+        </productArray>
+    </Furniture>
+    <Furniture>
+        <id>123000582</id>
+        <name><![CDATA[炽焰红莲凳子]]></name>
+        <info><![CDATA[炽焰红莲家具]]></info>
+        <recycleMaterialArray>
+        </recycleMaterialArray>
+        <rechargeMoneyPerDay>0</rechargeMoneyPerDay>
+        <settleType>102</settleType>
+        <comfortable>7</comfortable>
+        <settleLayer>25</settleLayer>
+        <funcType>0</funcType>
+        <expireTime>0</expireTime>
+        <buildLevel>0</buildLevel>
+        <sendExp>0</sendExp>
+        <buildEnergy>0</buildEnergy>
+        <buildMaterialArray>
+        </buildMaterialArray>
+        <productArray>
+        </productArray>
+    </Furniture>
+    <Furniture>
+        <id>123000583</id>
+        <name><![CDATA[炽焰红莲桌子]]></name>
+        <info><![CDATA[炽焰红莲家具]]></info>
+        <recycleMaterialArray>
         </recycleMaterialArray>
         <rechargeMoneyPerDay>0</rechargeMoneyPerDay>
         <settleType>102</settleType>

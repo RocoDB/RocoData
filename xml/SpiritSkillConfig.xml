@@ -4193,8 +4193,8 @@
 <SpiritSkillDes attackType="2" damageType="2" description="据本次威力伤害回复自身精力，出手时受到伤害则重置其正面强化并删除其PP，否则必定造成克制伤害。获得狐尾附身，且达到九尾时追加固伤。" id="3961" name="九尾劲舞" power="120" ppMax="9" property="2" speed="8" src="5005_.swf" superFormID="" superFormSrc=""/>
 <SpiritSkillDes attackType="1" damageType="2" description="据九月尾巴数与本技能使用次数提升威力伤害。提升自身命中并回复其他技能PP；对手存在克制自身属性的技能则降低受到的后手克制伤害。场上为暴晒天气则额外提升命中强化并造成波及伤害；反之不为则减少天气环境回合数，减少后若仍有则回合内提升自身技能先手值。" id="3963" name="狐火" power="100" ppMax="9" property="2" speed="9" src="4005_.swf" superFormID="" superFormSrc=""/>
 <SpiritSkillDes attackType="2" damageType="2" description="攻击新目标时回复除本技能外的威力技能PP；暴晒天气下删掉对手PP，若其携带非火属性技能则使删PP效果显著。混乱对手并追加固伤，若对手全体宠物中存在水或土或石其一属性则提升固伤比例。自身先手则降低所受威力伤害和对手精力回复效果，若狐尾达到九尾时提升降低量；后手则回复自身精力并造成对手精力最多的队友波及伤害。连续使用本技能且四次元九尾PP大于一半时则将PP置于3。" id="3964" name="障眼法" power="120" ppMax="9" property="2" speed="9" src="5002_.swf" superFormID="" superFormSrc=""/>
-<SpiritSkillDes attackType="2" damageType="1" description="空" id="4006" name="AG1" power="90" ppMax="13" property="16" speed="8" src="5005_.swf" superFormID="" superFormSrc=""/>
-<SpiritSkillDes attackType="1" damageType="3" description="空" id="4007" name="AG2" power="--" ppMax="7" property="7" speed="13" src="6004_.swf" superFormID="" superFormSrc=""/>
+<SpiritSkillDes attackType="2" damageType="1" description="赋予自身噬血标记，并召唤血月天气持续一定回合。回复自身其他技能PP并随机提升自身未持有的正面强化。若自身精力降低效果≥30%则提升技能威力值并失去抵抗关系，且追加固伤；否则自身获得护盾。" id="4006" name="噬血缠剑" power="90" ppMax="13" property="16" speed="8" src="5005_.swf" superFormID="" superFormSrc=""/>
+<SpiritSkillDes attackType="1" damageType="3" description="净化自身并回复精力，同时据噬血标记降低双方精力回复效果持续一定回合。免疫异常与负面5回合，回合内根据自身降低精力回复效果获得固伤减免并提升威力伤害；非首回合受到先手伤害时额外降低自身精力回复效果；若在回合期间降低效果失效则额外回复自身精力。" id="4007" name="绯角姿态" power="--" ppMax="7" property="7" speed="13" src="6004_.swf" superFormID="" superFormSrc=""/>
 <SpiritSkillDes attackType="1" damageType="3" description="空。" id="4002" name="AA1" power="--" ppMax="6" property="18" speed="15" src="6009_.swf" superFormID="" superFormSrc=""/>
 <SpiritSkillDes attackType="2" damageType="3" description="空。" id="4003" name="AA2" power="--" ppMax="10" property="18" speed="11" src="5011_.swf" superFormID="" superFormSrc=""/>
 <SpiritSkillDes attackType="2" damageType="1" description="空。" id="4004" name="AA3" power="50" ppMax="12" property="18" speed="12" src="5006_.swf" superFormID="" superFormSrc=""/>
@@ -4211,15 +4211,18 @@
 <SpiritSkillDes attackType="1" damageType="3" description="净化并回复自身精力，免疫异常并召唤冰雹天气均持续6回合，回合内：降低所受每段伤害且先手时额外降低所受威力伤害，后手时额外降低所受固伤。据对手被搭配的服饰追加效果，帽子降低其精力回复效果；衣裳使其获得的正面强化减半，鞋子降低其技能先手值。被动：首次搭配场上对手时，吸取其全技能PP回复自身。" id="3983" name="时尚搭配" power="--" ppMax="6" property="6" speed="15" src="6008_.swf" superFormID="" superFormSrc=""/>
 <SpiritSkillDes attackType="1" damageType="3" description="首回合：先手时额外发动本技能2回合并为对手搭配一顶帽子。冰冻对手并使其正面强化减半。每回合：净化自身并据对手全体搭配进度追加冰属性魔法威力固伤且回复自身精力。末回合：闪避后手技能，若已为场上对手完成全部搭配，则下次使用本技能时，减半对手正面强化效果增强为倒置对手正面强化。" id="3984" name="配顶帽子" power="--" ppMax="10" property="6" speed="10" src="4067_.swf" superFormID="" superFormSrc=""/>
 <SpiritSkillDes attackType="2" damageType="2" description="为对手搭配一件衣裳并据对手全体搭配进度提升本技能威力。据对手最近使用技能剩余PP值删除该技能PP，本次删除量不足3时，额外回复自身技能PP。出手未受伤时，额外降低对手1级魔防，若已为2名及以上对手搭配过衣裳，则增强本次降低魔防效果。" id="3985" name="换件衣裳" power="110" ppMax="12" property="6" speed="11" src="5006_.swf" superFormID="" superFormSrc=""/>
-<SpiritSkillDes attackType="2" damageType="2" description="后手时强化自身1级魔攻并为对手搭配一双鞋子。吸取对手全技能PP回复自身并据其身上的搭配进度追加固伤，已为其完成全部搭配时，额外召唤冰雹天气。对手无正面强化时，额外删除其全技能PP。自身精力不超过一半时，额外吸取对手精力回复自身。" id="3986" name="穿双鞋子" power="100" ppMax="12" property="6" speed="10" src="5012_.swf" superFormID="" superFormSrc=""/>
+<SpiritSkillDes attackType="2" damageType="2" description="后手时强化自身1级魔攻并为对手搭配一双鞋子。吸取对手全技能PP回复自身并据其身上的搭配进度追加固伤，已为其完成全部搭配时，额外召唤冰雹天气。对手有负面强化时，额外删除其全技能PP。自身精力不超过一半时，额外吸取对手精力回复自身。" id="3986" name="穿双鞋子" power="100" ppMax="12" property="6" speed="10" src="5012_.swf" superFormID="" superFormSrc=""/>
 <SpiritSkillDes attackType="1" damageType="3" description="空。" id="3997" name="BB1" power="--" ppMax="6" property="6" speed="15" src="6001_.swf" superFormID="" superFormSrc=""/>
 <SpiritSkillDes attackType="2" damageType="3" description="空。" id="3998" name="BB2" power="--" ppMax="10" property="6" speed="8" src="5013_.swf" superFormID="" superFormSrc=""/>
 <SpiritSkillDes attackType="1" damageType="2" description="空。" id="3999" name="BB3" power="100" ppMax="10" property="6" speed="11" src="4038_.swf" superFormID="" superFormSrc=""/>
-<SpiritSkillDes attackType="2" damageType="2" description="空。" id="4000" name="BB4" power="100" ppMax="12" property="6" speed="10" src="5006_.swf" superFormID="" superFormSrc=""/>
-<SpiritSkillDes attackType="1" damageType="2" description="空。" id="4001" name="BB5" power="100" ppMax="12" property="6" speed="9" src="4039_.swf" superFormID="" superFormSrc=""/>
-<SpiritSkillDes attackType="1" damageType="3" description="空。" id="4010" name="EH1" power="0" ppMax="8" property="13" speed="10" src="7002_.swf" superFormID="" superFormSrc=""/>
+<SpiritSkillDes attackType="2" damageType="2" description="空。" id="4000" name="BB4" power="90" ppMax="12" property="6" speed="10" src="5006_.swf" superFormID="" superFormSrc=""/>
+<SpiritSkillDes attackType="1" damageType="2" description="空。" id="4001" name="BB5" power="80" ppMax="12" property="6" speed="9" src="4039_.swf" superFormID="" superFormSrc=""/>
+<SpiritSkillDes attackType="1" damageType="3" description="空。" id="4010" name="EH1" power="--" ppMax="8" property="13" speed="10" src="7002_.swf" superFormID="" superFormSrc=""/>
 <SpiritSkillDes attackType="2" damageType="2" description="空。" id="4011" name="EH2" power="100" ppMax="10" property="13" speed="8" src="5005_.swf" superFormID="" superFormSrc=""/>
-
+<SpiritSkillDes attackType="1" damageType="3" description="连续发动技能5回合。首回合：回复自身其他技能PP，束缚并寄生对手且将其锁定，任意一项异常施加成功时获得1节莲藕并提升下次技能威力。每回合：据已发动的回合数追加固伤，对手被锁定时额外提升固伤。末回合：若场上对手已被锁定，则获得3节莲藕。" id="3957" name="断藕取材" power="--" ppMax="12" property="5" speed="10" src="4019_.swf" superFormID="" superFormSrc=""/>
+<SpiritSkillDes attackType="1" damageType="3" description="净化并回复自身精力，免疫异常并召唤暴晒天气均持续5回合，回合内：据自身当前精力提升双防能力值并降低所受固伤且据自身已损精力值回复精力；龙属性对手对自身造成的伤害额外降低。" id="3958" name="滑轮取火" power="--" ppMax="6" property="2" speed="13" src="6008_.swf" superFormID="" superFormSrc=""/>
+<SpiritSkillDes attackType="2" damageType="1" description="删除对手全技能PP，自身有正面速度强化时，将其重置并追加固伤且据重置的强化等级数提升追加固伤段数。后手时，强化自身2级速度。攻击时，烹饪自身获得的1节莲藕后，额外删除对手全技能PP并获得1级速度强化且回复自身精力。" id="3959" name="混天串烧" power="90" ppMax="10" property="2" speed="11" src="5014_.swf" superFormID="" superFormSrc=""/>
+<SpiritSkillDes attackType="2" damageType="1" description="自身有正面速度强化时，额外提升本技能先手值。强化自身1级物攻并删除对手最近使用技能PP，自身精力低于一半时额外获得闪避1回合。攻击时，烹饪自身获得的1节莲藕后，召唤暴晒天气并据自身当前精力提升威力且强化1级速度。出手未受伤时，获得1节莲藕，若场上对手未被锁定则额外获得1节。" id="3960" name="火尖烹饪" power="100" ppMax="10" property="2" speed="8" src="5007_.swf" superFormID="" superFormSrc=""/>
 
 
 

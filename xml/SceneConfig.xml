@@ -632,6 +632,7 @@
   <SceneDes bgMusic="new_140.swf" id="518" name="星空书房" sceneVer="1" top="515" ver="1.000"/>
   <SceneDes bgMusic="new_141.swf" id="519" name="幻彩庭院" sceneVer="1" top="519" ver="1.000"/>
   <SceneDes bgMusic="new_142.swf" id="520" name="枫盛小院" sceneVer="1" top="170" ver="1.000"/>
+  <SceneDes bgMusic="new_69.swf|amb_3.swf" id="521" name="枫雪右岸" sceneVer="1" top="170" ver="1.000"/>
    
   <SceneDes bgMusic="new_59.swf" id="2001" name="商店街" sceneVer="1" top="2001" ver="1.00000"/>
   <SceneDes bgMusic="new_59.swf" id="2002" name="VIP魔法台" sceneVer="1" top="2002" ver="1.00000"/>

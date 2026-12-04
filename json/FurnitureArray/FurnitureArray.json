@@ -12621,20 +12621,7 @@
       "id": "121000422",
       "name": "帕恰狗·壁纸",
       "info": "帕恰狗家具",
-      "recycleMaterialArray": [
-        {
-          "materialId": "67239984",
-          "materialNum": "70"
-        },
-        {
-          "materialId": "117506052",
-          "materialNum": "1"
-        },
-        {
-          "materialId": "117506054",
-          "materialNum": "1"
-        }
-      ],
+      "recycleMaterialArray": [],
       "echargeMoneyPerDay": "",
       "rechargeMoneyPerDay": "0",
       "settleType": "100",
@@ -12652,20 +12639,7 @@
       "id": "121000423",
       "name": "帕恰狗·地板",
       "info": "帕恰狗家具",
-      "recycleMaterialArray": [
-        {
-          "materialId": "67239984",
-          "materialNum": "70"
-        },
-        {
-          "materialId": "117506054",
-          "materialNum": "1"
-        },
-        {
-          "materialId": "117506057",
-          "materialNum": "1"
-        }
-      ],
+      "recycleMaterialArray": [],
       "echargeMoneyPerDay": "",
       "rechargeMoneyPerDay": "0",
       "settleType": "100",
@@ -12683,20 +12657,7 @@
       "id": "121000424",
       "name": "帕恰狗·门",
       "info": "帕恰狗家具",
-      "recycleMaterialArray": [
-        {
-          "materialId": "67239984",
-          "materialNum": "70"
-        },
-        {
-          "materialId": "117506051",
-          "materialNum": "1"
-        },
-        {
-          "materialId": "117506055",
-          "materialNum": "1"
-        }
-      ],
+      "recycleMaterialArray": [],
       "echargeMoneyPerDay": "",
       "rechargeMoneyPerDay": "0",
       "settleType": "100",
@@ -12714,20 +12675,7 @@
       "id": "121000425",
       "name": "美乐蒂·壁纸",
       "info": "美乐蒂家具",
-      "recycleMaterialArray": [
-        {
-          "materialId": "67239984",
-          "materialNum": "70"
-        },
-        {
-          "materialId": "117506057",
-          "materialNum": "1"
-        },
-        {
-          "materialId": "117506054",
-          "materialNum": "1"
-        }
-      ],
+      "recycleMaterialArray": [],
       "echargeMoneyPerDay": "",
       "rechargeMoneyPerDay": "0",
       "settleType": "100",
@@ -12745,20 +12693,7 @@
       "id": "121000426",
       "name": "美乐蒂·地板",
       "info": "美乐蒂家具",
-      "recycleMaterialArray": [
-        {
-          "materialId": "67239984",
-          "materialNum": "70"
-        },
-        {
-          "materialId": "117506051",
-          "materialNum": "1"
-        },
-        {
-          "materialId": "117506054",
-          "materialNum": "1"
-        }
-      ],
+      "recycleMaterialArray": [],
       "echargeMoneyPerDay": "",
       "rechargeMoneyPerDay": "0",
       "settleType": "100",
@@ -12776,20 +12711,7 @@
       "id": "121000427",
       "name": "美乐蒂·门",
       "info": "美乐蒂家具",
-      "recycleMaterialArray": [
-        {
-          "materialId": "67239984",
-          "materialNum": "70"
-        },
-        {
-          "materialId": "117506054",
-          "materialNum": "1"
-        },
-        {
-          "materialId": "117506057",
-          "materialNum": "1"
-        }
-      ],
+      "recycleMaterialArray": [],
       "echargeMoneyPerDay": "",
       "rechargeMoneyPerDay": "0",
       "settleType": "100",
@@ -13045,6 +12967,60 @@
           "materialNum": "1"
         }
       ],
+      "echargeMoneyPerDay": "",
+      "rechargeMoneyPerDay": "0",
+      "settleType": "100",
+      "comfortable": "15",
+      "settleLayer": "7",
+      "funcType": "0",
+      "expireTime": "0",
+      "buildLevel": "0",
+      "sendExp": "0",
+      "buildEnergy": "0",
+      "buildMaterialArray": [],
+      "productArray": []
+    },
+    {
+      "id": "121000440",
+      "name": "炽焰红莲壁纸",
+      "info": "炽焰红莲家具",
+      "recycleMaterialArray": [],
+      "echargeMoneyPerDay": "",
+      "rechargeMoneyPerDay": "0",
+      "settleType": "100",
+      "comfortable": "10",
+      "settleLayer": "5",
+      "funcType": "0",
+      "expireTime": "0",
+      "buildLevel": "0",
+      "sendExp": "0",
+      "buildEnergy": "0",
+      "buildMaterialArray": [],
+      "productArray": []
+    },
+    {
+      "id": "121000441",
+      "name": "炽焰红莲地板",
+      "info": "炽焰红莲家具",
+      "recycleMaterialArray": [],
+      "echargeMoneyPerDay": "",
+      "rechargeMoneyPerDay": "0",
+      "settleType": "100",
+      "comfortable": "10",
+      "settleLayer": "3",
+      "funcType": "0",
+      "expireTime": "0",
+      "buildLevel": "0",
+      "sendExp": "0",
+      "buildEnergy": "0",
+      "buildMaterialArray": [],
+      "productArray": []
+    },
+    {
+      "id": "121000442",
+      "name": "炽焰红莲门",
+      "info": "炽焰红莲家具",
+      "recycleMaterialArray": [],
       "echargeMoneyPerDay": "",
       "rechargeMoneyPerDay": "0",
       "settleType": "100",
@@ -19584,20 +19560,7 @@
       "id": "122000267",
       "name": "帕恰狗·墙饰",
       "info": "帕恰狗家具",
-      "recycleMaterialArray": [
-        {
-          "materialId": "67239984",
-          "materialNum": "70"
-        },
-        {
-          "materialId": "117506054",
-          "materialNum": "1"
-        },
-        {
-          "materialId": "117506057",
-          "materialNum": "1"
-        }
-      ],
+      "recycleMaterialArray": [],
       "echargeMoneyPerDay": "",
       "rechargeMoneyPerDay": "0",
       "settleType": "101",
@@ -19615,20 +19578,7 @@
       "id": "122000268",
       "name": "美乐蒂·墙饰",
       "info": "美乐蒂家具",
-      "recycleMaterialArray": [
-        {
-          "materialId": "67239984",
-          "materialNum": "70"
-        },
-        {
-          "materialId": "117506051",
-          "materialNum": "1"
-        },
-        {
-          "materialId": "117506054",
-          "materialNum": "1"
-        }
-      ],
+      "recycleMaterialArray": [],
       "echargeMoneyPerDay": "",
       "rechargeMoneyPerDay": "0",
       "settleType": "101",
@@ -19714,6 +19664,24 @@
           "materialNum": "1"
         }
       ],
+      "echargeMoneyPerDay": "",
+      "rechargeMoneyPerDay": "0",
+      "settleType": "101",
+      "comfortable": "8",
+      "settleLayer": "15",
+      "funcType": "0",
+      "expireTime": "0",
+      "buildLevel": "0",
+      "sendExp": "0",
+      "buildEnergy": "0",
+      "buildMaterialArray": [],
+      "productArray": []
+    },
+    {
+      "id": "122000273",
+      "name": "炽焰红莲墙饰",
+      "info": "炽焰红莲家具",
+      "recycleMaterialArray": [],
       "echargeMoneyPerDay": "",
       "rechargeMoneyPerDay": "0",
       "settleType": "101",
@@ -35277,20 +35245,7 @@
       "id": "123000556",
       "name": "帕恰狗·床",
       "info": "帕恰狗家具",
-      "recycleMaterialArray": [
-        {
-          "materialId": "67239984",
-          "materialNum": "70"
-        },
-        {
-          "materialId": "117506051",
-          "materialNum": "1"
-        },
-        {
-          "materialId": "117506055",
-          "materialNum": "1"
-        }
-      ],
+      "recycleMaterialArray": [],
       "echargeMoneyPerDay": "",
       "rechargeMoneyPerDay": "0",
       "settleType": "102",
@@ -35308,20 +35263,7 @@
       "id": "123000557",
       "name": "帕恰狗·地毯",
       "info": "帕恰狗家具",
-      "recycleMaterialArray": [
-        {
-          "materialId": "67239984",
-          "materialNum": "70"
-        },
-        {
-          "materialId": "117506051",
-          "materialNum": "1"
-        },
-        {
-          "materialId": "117506054",
-          "materialNum": "1"
-        }
-      ],
+      "recycleMaterialArray": [],
       "echargeMoneyPerDay": "",
       "rechargeMoneyPerDay": "0",
       "settleType": "102",
@@ -35339,20 +35281,7 @@
       "id": "123000558",
       "name": "帕恰狗·凳子",
       "info": "帕恰狗家具",
-      "recycleMaterialArray": [
-        {
-          "materialId": "67239984",
-          "materialNum": "70"
-        },
-        {
-          "materialId": "117506054",
-          "materialNum": "1"
-        },
-        {
-          "materialId": "117506057",
-          "materialNum": "1"
-        }
-      ],
+      "recycleMaterialArray": [],
       "echargeMoneyPerDay": "",
       "rechargeMoneyPerDay": "0",
       "settleType": "102",
@@ -35370,20 +35299,7 @@
       "id": "123000559",
       "name": "帕恰狗·桌子",
       "info": "帕恰狗家具",
-      "recycleMaterialArray": [
-        {
-          "materialId": "67239984",
-          "materialNum": "70"
-        },
-        {
-          "materialId": "117506051",
-          "materialNum": "1"
-        },
-        {
-          "materialId": "117506055",
-          "materialNum": "1"
-        }
-      ],
+      "recycleMaterialArray": [],
       "echargeMoneyPerDay": "",
       "rechargeMoneyPerDay": "0",
       "settleType": "102",
@@ -35401,20 +35317,7 @@
       "id": "123000560",
       "name": "美乐蒂·床",
       "info": "美乐蒂家具",
-      "recycleMaterialArray": [
-        {
-          "materialId": "67239984",
-          "materialNum": "70"
-        },
-        {
-          "materialId": "117506052",
-          "materialNum": "1"
-        },
-        {
-          "materialId": "117506054",
-          "materialNum": "1"
-        }
-      ],
+      "recycleMaterialArray": [],
       "echargeMoneyPerDay": "",
       "rechargeMoneyPerDay": "0",
       "settleType": "102",
@@ -35432,20 +35335,7 @@
       "id": "123000561",
       "name": "美乐蒂·地毯",
       "info": "美乐蒂家具",
-      "recycleMaterialArray": [
-        {
-          "materialId": "67239984",
-          "materialNum": "70"
-        },
-        {
-          "materialId": "117506054",
-          "materialNum": "1"
-        },
-        {
-          "materialId": "117506057",
-          "materialNum": "1"
-        }
-      ],
+      "recycleMaterialArray": [],
       "echargeMoneyPerDay": "",
       "rechargeMoneyPerDay": "0",
       "settleType": "102",
@@ -35463,20 +35353,7 @@
       "id": "123000562",
       "name": "美乐蒂·凳子",
       "info": "美乐蒂家具",
-      "recycleMaterialArray": [
-        {
-          "materialId": "67239984",
-          "materialNum": "70"
-        },
-        {
-          "materialId": "117506051",
-          "materialNum": "1"
-        },
-        {
-          "materialId": "117506055",
-          "materialNum": "1"
-        }
-      ],
+      "recycleMaterialArray": [],
       "echargeMoneyPerDay": "",
       "rechargeMoneyPerDay": "0",
       "settleType": "102",
@@ -35494,20 +35371,7 @@
       "id": "123000563",
       "name": "美乐蒂·桌子",
       "info": "美乐蒂家具",
-      "recycleMaterialArray": [
-        {
-          "materialId": "67239984",
-          "materialNum": "70"
-        },
-        {
-          "materialId": "117506051",
-          "materialNum": "1"
-        },
-        {
-          "materialId": "117506054",
-          "materialNum": "1"
-        }
-      ],
+      "recycleMaterialArray": [],
       "echargeMoneyPerDay": "",
       "rechargeMoneyPerDay": "0",
       "settleType": "102",
@@ -35848,6 +35712,78 @@
           "materialNum": "1"
         }
       ],
+      "echargeMoneyPerDay": "",
+      "rechargeMoneyPerDay": "0",
+      "settleType": "102",
+      "comfortable": "7",
+      "settleLayer": "25",
+      "funcType": "0",
+      "expireTime": "0",
+      "buildLevel": "0",
+      "sendExp": "0",
+      "buildEnergy": "0",
+      "buildMaterialArray": [],
+      "productArray": []
+    },
+    {
+      "id": "123000580",
+      "name": "炽焰红莲床",
+      "info": "炽焰红莲家具",
+      "recycleMaterialArray": [],
+      "echargeMoneyPerDay": "",
+      "rechargeMoneyPerDay": "0",
+      "settleType": "102",
+      "comfortable": "7",
+      "settleLayer": "23",
+      "funcType": "0",
+      "expireTime": "0",
+      "buildLevel": "0",
+      "sendExp": "0",
+      "buildEnergy": "0",
+      "buildMaterialArray": [],
+      "productArray": []
+    },
+    {
+      "id": "123000581",
+      "name": "炽焰红莲地毯",
+      "info": "炽焰红莲家具",
+      "recycleMaterialArray": [],
+      "echargeMoneyPerDay": "",
+      "rechargeMoneyPerDay": "0",
+      "settleType": "102",
+      "comfortable": "7",
+      "settleLayer": "25",
+      "funcType": "0",
+      "expireTime": "0",
+      "buildLevel": "0",
+      "sendExp": "0",
+      "buildEnergy": "0",
+      "buildMaterialArray": [],
+      "productArray": []
+    },
+    {
+      "id": "123000582",
+      "name": "炽焰红莲凳子",
+      "info": "炽焰红莲家具",
+      "recycleMaterialArray": [],
+      "echargeMoneyPerDay": "",
+      "rechargeMoneyPerDay": "0",
+      "settleType": "102",
+      "comfortable": "7",
+      "settleLayer": "25",
+      "funcType": "0",
+      "expireTime": "0",
+      "buildLevel": "0",
+      "sendExp": "0",
+      "buildEnergy": "0",
+      "buildMaterialArray": [],
+      "productArray": []
+    },
+    {
+      "id": "123000583",
+      "name": "炽焰红莲桌子",
+      "info": "炽焰红莲家具",
+      "recycleMaterialArray": [],
       "echargeMoneyPerDay": "",
       "rechargeMoneyPerDay": "0",
       "settleType": "102",
