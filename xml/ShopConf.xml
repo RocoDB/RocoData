@@ -763,6 +763,7 @@
 <item type="4" id="67374996" itemName="梦魇园游主题家具" tips="梦魇园游主题系列家具" />
 <item type="4" id="67375020" itemName="跃动魔方主题家具" tips="跃动魔方主题家具" />
 <item type="4" id="67375033" itemName="汐誓绮涟主题家具" tips="汐誓绮涟主题家具" />
+<item type="4" id="67375040" itemName="冰阙寒庭主题家具" tips="冰阙寒庭主题家具" />
 <item type="4" id="122000131" itemName="彩色粽子" tips="端午系列家具" />
 <item type="4" id="121000156" itemName="端午节壁纸" tips="端午系列家具" />
 <item type="4" id="121000157" itemName="端午节地板" tips="端午系列家具" />
@@ -970,6 +971,14 @@
 <item type="4" id="121000405" itemName="汐誓绮涟门" tips="汐誓绮涟主题家具" />
 <item type="4" id="123000538" itemName="汐誓绮涟椅子" tips="汐誓绮涟主题家具" />
 <item type="4" id="123000539" itemName="汐誓绮涟桌子" tips="汐誓绮涟主题家具" />
+<item type="4" id="121000437" itemName="冰阙寒庭壁纸" tips="冰阙寒庭主题家具" />
+<item type="4" id="121000438" itemName="冰阙寒庭地板" tips="冰阙寒庭主题家具" />
+<item type="4" id="121000439" itemName="冰阙寒庭门" tips="冰阙寒庭主题家具" />
+<item type="4" id="122000272" itemName="冰阙寒庭墙饰" tips="冰阙寒庭主题家具" />
+<item type="4" id="123000576" itemName="冰阙寒庭床" tips="冰阙寒庭主题家具" />
+<item type="4" id="123000577" itemName="冰阙寒庭地毯" tips="冰阙寒庭主题家具" />
+<item type="4" id="123000578" itemName="冰阙寒庭椅子" tips="冰阙寒庭主题家具" />
+<item type="4" id="123000579" itemName="冰阙寒庭桌子" tips="冰阙寒庭主题家具" />
 <item type="5" id="100990988" itemName="知识兔子小屋" tips="农场装扮，不过期哦！" />
 <item type="5" id="101056524" itemName="夏日躺椅" tips="农场装扮，不过期哦！" />
 <item type="5" id="101122060" itemName="美味圣代杯" tips="农场装扮，不过期哦！" />
@@ -1501,6 +1510,14 @@
 <item type="7" id="33816728" itemName="圣诞小红鞋" tips="圣诞套装" />
 <item type="7" id="33947707" itemName="圣诞雪人手杖" tips="圣诞套装" />
 <item type="7" id="34013288" itemName="冰企鹅气球" tips="圣诞套装" />
+<item type="7" id="67375041" itemName="碎镜龙铠套装" tips="碎镜龙铠套装" />
+<item type="7" id="33620453" itemName="碎镜龙铠头发" tips="碎镜龙铠套装" />
+<item type="7" id="33751515" itemName="碎镜龙铠衣服" tips="碎镜龙铠套装" />
+<item type="7" id="33817022" itemName="碎镜龙铠鞋子" tips="碎镜龙铠套装" />
+<item type="7" id="33882303" itemName="碎镜龙铠翅膀" tips="碎镜龙铠套装" />
+<item type="7" id="33947835" itemName="碎镜龙铠镜盾" tips="碎镜龙铠套装" />
+<item type="7" id="34013559" itemName="碎镜龙铠晶剑" tips="碎镜龙铠套装" />
+<item type="7" id="34209866" itemName="碎镜龙铠法阵" tips="碎镜龙铠套装" />
 <item type="7" id="34275368" itemName="月饼魔法装扮" tips="月饼魔法装扮" />
 <item type="7" id="151715851" itemName="圣域左将套装" tips="圣域左将魔法装扮" />
 <item type="7" id="151715845" itemName="堕天使套装" tips="堕天使魔法装扮" />

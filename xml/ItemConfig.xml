@@ -5865,6 +5865,14 @@
     <ExpireTime>0</ExpireTime>
  </Item>
   <Item>
+    <ID>33620456</ID>
+    <Name>审判者霜刺头发</Name>
+    <Price>0</Price>
+    <Desc><![CDATA[审判者霜刺套装]]></Desc>
+    <Unique>1</Unique>
+    <ExpireTime>0</ExpireTime>
+ </Item>
+  <Item>
     <ID>33685505</ID>
     <Name>黑眼镜红鼻子</Name>
     <Price>2250</Price>
@@ -9937,6 +9945,14 @@
     <ExpireTime>0</ExpireTime>
  </Item>
   <Item>
+    <ID>33751518</ID>
+    <Name>审判者霜刺衣服</Name>
+    <Price>0</Price>
+    <Desc><![CDATA[审判者霜刺套装]]></Desc>
+    <Unique>1</Unique>
+    <ExpireTime>0</ExpireTime>
+ </Item>
+  <Item>
     <ID>33816577</ID>
     <Name>普通公民鞋（女）</Name>
     <Price>20</Price>
@@ -13506,6 +13522,14 @@
     <ExpireTime>0</ExpireTime>
  </Item>
   <Item>
+    <ID>33817025</ID>
+    <Name>审判者霜刺鞋子</Name>
+    <Price>0</Price>
+    <Desc><![CDATA[审判者霜刺套装]]></Desc>
+    <Unique>1</Unique>
+    <ExpireTime>0</ExpireTime>
+ </Item>
+  <Item>
     <ID>33882113</ID>
     <Name>小翅膀</Name>
     <Price>20</Price>
@@ -15035,6 +15059,14 @@
     <ExpireTime>0</ExpireTime>
  </Item>
   <Item>
+    <ID>33882306</ID>
+    <Name>审判者霜刺背饰</Name>
+    <Price>0</Price>
+    <Desc><![CDATA[审判者霜刺套装]]></Desc>
+    <Unique>1</Unique>
+    <ExpireTime>0</ExpireTime>
+ </Item>
+  <Item>
     <ID>33947649</ID>
     <Name>蓝色小提包</Name>
     <Price>0</Price>
@@ -16495,6 +16527,30 @@
     <Name>小玉时刻相机</Name>
     <Price>0</Price>
     <Desc><![CDATA[小玉时刻套装]]></Desc>
+    <Unique>1</Unique>
+    <ExpireTime>0</ExpireTime>
+ </Item>
+  <Item>
+    <ID>33947837</ID>
+    <Name>审判者霜刺手持</Name>
+    <Price>0</Price>
+    <Desc><![CDATA[审判者霜刺套装]]></Desc>
+    <Unique>1</Unique>
+    <ExpireTime>0</ExpireTime>
+ </Item>
+  <Item>
+    <ID>33947838</ID>
+    <Name>至臻·审判者霜刺手持</Name>
+    <Price>0</Price>
+    <Desc><![CDATA[至臻·审判者霜刺手持]]></Desc>
+    <Unique>1</Unique>
+    <ExpireTime>0</ExpireTime>
+ </Item>
+  <Item>
+    <ID>33947839</ID>
+    <Name>冰龙王纪念包包</Name>
+    <Price>0</Price>
+    <Desc><![CDATA[冰龙王的包包]]></Desc>
     <Unique>1</Unique>
     <ExpireTime>0</ExpireTime>
  </Item>
@@ -20272,6 +20328,14 @@
     <Name>冰镇藕霸法阵</Name>
     <Price>0</Price>
     <Desc><![CDATA[冰镇藕霸套装]]></Desc>
+    <Unique>1</Unique>
+    <ExpireTime>0</ExpireTime>
+ </Item>
+  <Item>
+    <ID>34209869</ID>
+    <Name>审判者霜刺法阵</Name>
+    <Price>0</Price>
+    <Desc><![CDATA[审判者霜刺套装]]></Desc>
     <Unique>1</Unique>
     <ExpireTime>0</ExpireTime>
  </Item>
@@ -56760,6 +56824,22 @@
     <Name>灰色2星情报蛋</Name>
     <Price>0</Price>
     <Desc><![CDATA[哨兵因因的情报中获取的宠物蛋。可随机孵化出宠物。]]></Desc>
+    <Unique>0</Unique>
+    <ExpireTime>0</ExpireTime>
+ </Item>
+  <Item>
+    <ID>67375040</ID>
+    <Name>冰阙寒庭主题家具</Name>
+    <Price>0</Price>
+    <Desc><![CDATA[冰阙寒庭主题家具]]></Desc>
+    <Unique>0</Unique>
+    <ExpireTime>0</ExpireTime>
+ </Item>
+  <Item>
+    <ID>67375041</ID>
+    <Name>碎镜龙铠套装</Name>
+    <Price>0</Price>
+    <Desc><![CDATA[碎镜龙铠套装]]></Desc>
     <Unique>0</Unique>
     <ExpireTime>0</ExpireTime>
  </Item>
